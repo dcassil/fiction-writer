@@ -1,6 +1,6 @@
-# Fiction Studio Lite — v0.2.0 preview
+# Fiction Studio Lite — v0.2.1 preview
 
-A portable skills-only fiction development, drafting and editorial toolkit. No custom server or API. Includes progressive creative collaboration, comparative style calibration, continuity and revision workflows.
+A portable skills-only fiction development, drafting and editorial toolkit. No custom server or API. Includes progressive creative collaboration, comparative style calibration, continuity and revision workflows. Open-ended creative development now defaults to brief collaboration, original story exploration and proactive refinement before presenting proposals. Explicit immediate requests and settled creative choices retain direct delivery.
 
 ## Install in Codex
 
@@ -12,4 +12,4 @@ Development preview; authenticated native activation of this version remains unv
 
 ## Distribution
 
-Runtime source version: 0.2.0. No open-source license has been selected; public visibility alone does not grant redistribution rights.
+Runtime source version: 0.2.1. No open-source license has been selected; public visibility alone does not grant redistribution rights.

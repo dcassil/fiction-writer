@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fiction-studio-lite",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A reusable fiction production and editorial team using skills, portable text documents, and optional existing GitHub and scheduling tools.",
   "keywords": [
     "fiction",
