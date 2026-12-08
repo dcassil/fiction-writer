@@ -1,0 +1,17 @@
+{
+  "name": "fiction-studio-lite",
+  "version": "0.2.1",
+  "description": "A reusable fiction production and editorial team using skills, portable text documents, and optional existing GitHub and scheduling tools.",
+  "author": {
+    "name": "Daniel Cassil",
+    "url": "https://github.com/dcassil"
+  },
+  "repository": "https://github.com/dcassil/fiction-writer",
+  "keywords": [
+    "fiction",
+    "creative-writing",
+    "editing",
+    "manuscript",
+    "story-development"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "fiction-writer",
+  "owner": {
+    "name": "Daniel Cassil",
+    "url": "https://github.com/dcassil"
+  },
+  "metadata": {
+    "description": "Fiction development, drafting and editorial skills."
+  },
+  "plugins": [
+    {
+      "name": "fiction-studio-lite",
+      "source": "./plugins/fiction-studio-lite",
+      "description": "A reusable fiction production and editorial team using skills, portable text documents, and optional existing GitHub and scheduling tools.",
+      "category": "productivity"
+    }
+  ]
+}
