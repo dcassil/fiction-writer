@@ -1,0 +1,20 @@
+{
+  "name": "fiction-writer",
+  "interface": {
+    "displayName": "Fiction Writer"
+  },
+  "plugins": [
+    {
+      "name": "fiction-studio-lite",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fiction-studio-lite"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
