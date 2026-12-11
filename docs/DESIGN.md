@@ -17,7 +17,7 @@ flowchart TD
  S --> B
 ```
 
-Five core skills: story architect, novelist, blind reader, continuity ledger (which runs the chapter update), and learn/ingest. Everything else in the [catalog](skills/README.md) is deferred. Skills are callable capabilities, not permanent agents or mandatory stages.
+Seven core capabilities: architect, novelist, reader, editor, continuity (which runs the chapter update), learn/ingest and colab. They are lightweight capabilities one model can perform, not seven agent systems, and none is a mandatory stage. Everything else in the [catalog](skills/README.md) is deferred.
 
 ## Data model
 Story state is plain text in the project (and in the series home for shared data); the database is an index.
@@ -28,7 +28,7 @@ Story state is plain text in the project (and in the series home for shared data
 - [Voice sheets](VOICE-SHEETS.md): per-character anchor lines and habits.
 - [Scene briefs](SCENE-BRIEF.md): the novelist's input for each scene.
 - Tics ledger: per-book tally of recurring devices in accepted chapters. See [continuity](skills/continuity.md).
-- Creative profile: the author's accepted prose first, then other samples; narrator voice; contextual preferences; evidence from selections.
+- Creative profile: the author's own prose first, then other samples, each with its provenance (see [learn](skills/learn.md)); narrator voice; contextual preferences; evidence from selections.
 - Developmental memory: hypotheses, discarded options, author feedback, open questions. Not injected by default.
 - Manuscript: versioned chapters and scenes, revision history.
 - Feedback: specific span, observed effect, inferred issue, severity, confidence, optional alternative, source, disposition.
@@ -48,10 +48,10 @@ Mark canon against hypothesis. Limit style samples to the current need. Preserve
 Each skill declares purpose, when to use it, required and forbidden context, inputs, outputs, allowed writes, budget and stop conditions. It may produce prose, alternatives, observations or a proposed state update; creative output is not forced into an analytical schema. Any skill can be called directly without launching a workflow. Metadata stays out of final prose.
 
 ## Authority and gates
-Only accepted canon, explicit author constraints and file safety warrant hard validation. Contradictions can be intentional (unreliable narrators, lies, misdirection), so flag them with evidence. Thread, voice and tics reports are advisory. The author approves canon diffs and changes to threads, and consequential changes of direction, unless delegated. Protect accepted passages without freezing the manuscript.
+Only accepted canon, explicit author constraints and file safety warrant hard validation. Contradictions can be intentional (unreliable narrators, lies, misdirection), so flag them with evidence. Thread, voice and tics reports are advisory. The accepted manuscript is the ultimate authority: facts it states directly are recorded without approval. The author reviews inferences, conflicts, changes to shared series canon and changes of thread status, and approves consequential changes of direction, unless delegated. Unplanned material in a draft is a discovery, not a deviation. Protect accepted passages without freezing the manuscript.
 
 ## Chapter flow
-Architect names the chapter's threads and writes scene briefs -> novelist drafts uninterrupted -> optional blind read and targeted refinement -> author accepts -> chapter update proposes the canon diff, thread movements, voice anchors and tics tallies -> author approves. The last step is the only one that is not optional, because everything downstream depends on state being current. It should fit on one screen.
+Architect names the chapter's threads and writes scene briefs -> novelist drafts uninterrupted -> optional blind read and targeted refinement -> author accepts -> chapter update records what the text states, and proposes inferences, thread movements, voice anchors, tics tallies and discoveries -> author reviews what needs review. The update is the only step that is not optional, because everything downstream depends on state being current. What reaches the author should fit on one screen.
 
 ## Implementation phases
 Phase 0: prompt cards and the experiments in [research](RESEARCH.md), by hand. Phase 1: story-state files and the chapter update, still by hand or with a small script. Phase 2: reproducible CLI runner with context assembly and local index. Phase 3: optional routing, more skills and host integrations, each only once an experiment supports it. Do not expose account secrets; do not assume chat-account memory is available through an API or CLI.

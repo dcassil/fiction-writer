@@ -17,6 +17,8 @@ Output, by scale:
 
 Mark hard facts apart from provisional beats, and list open decisions. An independent second architect, or a second sample from the same one, can challenge weak causal links and predictable turns. The author or a delegated lead approves major changes and every opened, resolved or abandoned thread. Do not require exhaustive planning before experimenting with prose; threads can be opened retroactively when a draft discovers one.
 
+Not every thread needs a destination. Hold exploratory threads without one, and read the discoveries each chapter update reports: material moves from planned, to discovered, to developed only when someone chooses to build on it. Propose a larger role for what is working; leave most of the rest as texture. Plan against what the reader is carrying in mind at each point, not only against what has happened.
+
 When several plots orbit, check that each has its own question, its own carrier characters and a reason to touch the others. A subplot that could be lifted out without the main plot noticing is a candidate for cutting or binding in.
 
 ## Test

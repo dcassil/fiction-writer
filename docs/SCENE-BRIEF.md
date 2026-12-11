@@ -35,8 +35,19 @@ Stronger:
 
 Illustrative, not book canon. The [novelist note](skills/novelist.md) shows prose drafted from this brief.
 
+## How much to specify
+The contents above are one point on a range, and the right point is an open question that may differ by model and by scene.
+
+| Level | The writer receives |
+|---|---|
+| Minimal | Situation and narrative purpose |
+| Situational | Characters, wants, physical circumstances and relevant history (the brief above) |
+| Detailed | Developed scene progression and intended turning points |
+
+Less specification leaves more room for discovery and more risk of drift from the plan; more gives control and risks storyboard prose. Test all three (experiment 016) rather than assume the middle is best.
+
 ## Who writes it
 The architect or the author. Particulars are the part most worth a second mind; the deferred [scene imagination](skills/later/scene-imagination.md) note describes that. The brief is input to the novelist and is not checked off afterwards: a scene that ignores a particular and finds a better one has done its job.
 
 ## Test
-Same novelist, same scene, label brief against particulars brief. Blind readers judge how director-like each reads. This is experiment 016.
+Same novelist, same scene, at each of the three levels, plus an emotion-label brief as the control. Blind readers judge how director-like each reads; also count unplanned material the author would keep. This is experiment 016.

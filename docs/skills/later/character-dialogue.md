@@ -1,6 +1,6 @@
 # Character engine and dialogue
 
-Deferred in v2.1. The persistent part of this note (identity, voice, knowledge) is now the [voice sheet](../../VOICE-SHEETS.md) plus canon knowledge records, and is core. The multi-actor simulation below waits on experiment 005: it has to beat one writer with good voice sheets.
+Deferred in v2.1. The persistent part of this note (identity, voice, knowledge) is now the [voice sheet](../../VOICE-SHEETS.md) plus canon knowledge records, and is core. Building the multi-actor simulation below is deferred; investigating it is not. Run experiment 005 by hand early, two sessions each holding one character, and build only if it beats one writer with good voice sheets at equal cost.
 
 ## Vision
 Characters are people with independent lives, not employees of the plot. Dialogue should emerge from relationships, immediate desires, misunderstandings and individual voices.

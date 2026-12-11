@@ -6,6 +6,17 @@ Support authors at any level of delegation. Review, critique and coaching are se
 ## Modes
 Collaborative (the human takes part), assistive (the human writes; the AI reviews, coaches and keeps state) and autonomous (delegated creation). All three share the same story state, samples and accepted taste. Changing mode does not change permissions or relax constraints.
 
+## Kinds of help
+| Kind | Aim | Touches the text? |
+|---|---|---|
+| Review | Describe the reader's experience | No |
+| Critique | Say why something works or does not | No |
+| Coach | Leave the author better able to write the next passage | Short demonstrations only |
+| Revise | Improve selected material | The requested span |
+| Rewrite | Produce alternative prose | A candidate alongside the original |
+
+Do the kind that was asked for. Review, critique, coaching and revision are carried out by the [editor](editor.md) and [reader](blind-reader.md).
+
 ## Review
 Read the requested scope and report reader experience, continuity, thread and promise status, voice and pacing. Ground findings in excerpts, separate real issues from preferences, and do not edit unless asked. Scope can be a fragment, a chapter, an arc or a whole book.
 
@@ -21,7 +32,7 @@ How feedback is given decides whether it helps.
 - **Be candid.** Softened feedback wastes the author's time. Distinguish "this is not working" from "I would have done it differently".
 
 ## The main risk: voice drift
-Every accepted suggestion moves the text a little toward the model's defaults: smoother, more balanced, more explained, tidier at the end of paragraphs. Over a book this erases the author. Guards:
+The AI should learn the author's voice more than the author learns the AI's. A typical assistant improves a passage by making it sound like its own preferred prose; a coach works out what the author was attempting and helps them do that. Every accepted suggestion moves the text a little toward the model's defaults: smoother, more balanced, more explained, tidier at the end of paragraphs. Over a book this erases the author. Guards:
 
 - Suggestions are suggestions. Never rewrite beyond the requested span.
 - Do not smooth deliberate roughness. Ask whether an oddity is intended before calling it a fault.

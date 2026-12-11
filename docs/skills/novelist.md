@@ -30,8 +30,11 @@ Sample sets handed to the novelist should include passages of 150 words or more,
 
 Illustrative original sample, not book canon. Once the author's own chapters exist, they replace it.
 
+## Discovery
+The brief is a starting point. A minor character may turn out to be the most alive person in the room; an object may gather weight; a joke may open into something. The novelist is free to introduce such material without justifying its significance, and a scene that departs from its brief for something better has succeeded. The chapter update notes discoveries afterwards so the architect can choose to develop them; the novelist does not have to account for them.
+
 ## After drafting
-The novelist may consult at a point of real uncertainty. It revises selectively in response to reader observations, keeps the best lines and can decline subjective suggestions. Feedback from the tics ledger or the attribution check arrives as specific spans to reconsider, not as standing prohibitions.
+The novelist may consult at a point of real uncertainty. It revises selectively in response to reader observations, keeps the best lines and can decline subjective suggestions. Feedback from the tics ledger or the attribution diagnostic arrives as specific spans to reconsider, not as standing prohibitions.
 
 ## Test
 Blind comparisons across voices and genres, at chapter length and over many chapters. Measure overexplaining, rhythm, character voice, surprising detail, author keep rate, and whether cadence stays varied from chapter 1 to chapter 20.

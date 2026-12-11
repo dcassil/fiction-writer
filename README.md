@@ -15,12 +15,12 @@ Run experiments 001, 002 and 007 by hand on one real chapter before building any
 ## Story state
 The artifacts that keep a long work coherent. All are plain text files the author can read and edit.
 - [Plot threads, promises and arcs](docs/PLOT-THREADS.md): what is in motion and what the reader has been promised, across books.
-- [Voice sheets](docs/VOICE-SHEETS.md): each character's voice, anchored in accepted lines, with a routine check.
+- [Voice sheets](docs/VOICE-SHEETS.md): each character's voice, shown in accepted lines and exchanges.
 - [Scene brief](docs/SCENE-BRIEF.md): what the novelist is handed.
 - [Series and collections](docs/SERIES-AND-COLLECTIONS.md): shared canon and arcs without a required folder layout.
 
 ## Skills
-[Catalog](docs/skills/README.md). Five core skills to start: story architect, novelist, blind reader, continuity ledger, and learn/ingest. Author-facing: collaboration and coaching. The rest wait in `docs/skills/later/` until an experiment earns them a place.
+[Catalog](docs/skills/README.md). Seven lightweight capabilities to start: architect, novelist, reader, editor, continuity, learn/ingest and colab. One model can perform all of them. The rest wait in `docs/skills/later/` until an experiment earns them a place.
 
 ## Storage and collaboration
 - [Local-first storage](docs/LOCAL-FIRST.md): project files, local index, rights and privacy.

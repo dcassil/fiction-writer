@@ -11,8 +11,19 @@ Input only the material a reader would have seen, plus neutral reading condition
 
 The answer to "what are you still waiting to find out" is a reader's-eye list of open promises. Compare it with the [thread ledger](../PLOT-THREADS.md): a promise the ledger holds but no reader mentions was planted too quietly, and one readers hold that the ledger lacks was made by accident.
 
-## Voice attribution check
-For chapters with substantial dialogue, a second reader gets the dialogue with names and tags stripped, plus the [voice sheets](../VOICE-SHEETS.md), and guesses each speaker. Report interchangeable lines and characters who read as one another. This runs routinely, not as a one-off. Details in [voice sheets](../VOICE-SHEETS.md#routine-check).
+## Attachment
+Wanting to know what happens is not the same as caring who it happens to. Ask, at intervals through a book:
+
+- Who would you enjoy spending another chapter with, even if nothing important happened?
+- Which relationship are you most invested in?
+- Whose reaction to a coming event are you most curious about?
+- What ordinary experience would you like to see these characters share?
+- Who would you miss if they left the story?
+
+A character can be entertaining, interesting, sympathetic or emotionally important, and these are different things; note which. This is where a simulated reader is least trustworthy: it tends to name whoever has the most page time. Treat its answers as a prompt for the author and rely on human readers for evidence.
+
+## Voice attribution diagnostic
+On a sample of dialogue-heavy chapters, a second reader gets the dialogue with names and tags stripped, plus the [voice sheets](../VOICE-SHEETS.md), and guesses each speaker. It reports the trend and any characters who read as one another. It is a diagnostic, not a per-chapter gate. Details in [voice sheets](../VOICE-SHEETS.md#attribution-diagnostic).
 
 ## Test
 Compare informed editorial feedback with blind observations. For planned twists capture predictions beforehand; for sarcasm check recognition without cueing; for subtext check inferred emotions. Measure how well findings predict human reactions.

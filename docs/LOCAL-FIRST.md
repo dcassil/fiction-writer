@@ -26,7 +26,24 @@ project/
 Do not change existing user files without permission. Keep generated caches, private copyrighted text and tokens out of Git by default.
 
 ## Series home
-Each series or collection has a folder of the same kinds of files (canon, threads, voices, samples) for what its books share. It is registered by group UUID and can live in managed local storage, a folder the author picks or its own repository. Books link to it by ID, so no parent/child layout is required. See [series and collections](SERIES-AND-COLLECTIONS.md).
+Each series or collection has a folder of the same kinds of files for what its books share. By default Fiction Studio manages it centrally, beside the database:
+```
+.fiction-studio/           per-OS application data directory
+  studio.sqlite            index, relationships, learning events
+  global/                  author-global preferences
+  samples/                 author-global samples
+  series/
+    <series-id>/
+      series.json
+      canon/
+      threads/
+      voices/
+      timeline/
+      samples/
+      style.md
+  collections/
+```
+The author does not have to arrange book projects in any particular way. A series home is registered by group UUID and can instead live in a folder the author picks or in its own repository. Books link to it by ID, so no parent/child layout is required. See [series and collections](SERIES-AND-COLLECTIONS.md).
 
 ## Local database
 One lightweight database per machine (SQLite recommended) in the per-OS application data directory. It holds:

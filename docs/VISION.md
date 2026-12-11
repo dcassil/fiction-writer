@@ -25,7 +25,10 @@ Human-like qualities include purposeful imperfection, lived observation, individ
 6. Keep author intent, accepted canon and actual non-negotiables authoritative. Distinguish them from suggestions and subjective craft preferences.
 7. Treat model assignment, reasoning level and collaboration intensity as empirical choices, not permanent identities.
 8. Track what is in motion, not only what is true: threads, promises to the reader and arc positions are first-class, across books.
-9. When assisting, strengthen the author's voice; never drift it toward the model's.
+9. The AI learns the author's voice more than the author learns the AI's. This holds when assisting, and in what the system learns from: accepted AI prose is not the author's writing and must not become the anchor.
+10. Leave room for discovery and for not knowing yet. Unplanned material is not a failure to follow the outline, threads may be exploratory, and not everything in a book should turn out to matter.
+
+A standing question for every design choice: are we making the AI a better writer, or only better at following our definition of good writing? Experienced writers break nearly every principle and produce something extraordinary. Enough structure to keep a series coherent; enough freedom to produce what neither author nor architect expected.
 
 ## Success
 A reader wants to continue, recognizes distinct characters, experiences intended emotional beats without being instructed how to feel, discovers surprises that are earned, and remembers particular lines or scenes. Human blind comparisons across genres, sustained book quality, author acceptance and originality are stronger evidence than self-assigned scores. Respect creative freedom and reader disagreement.
