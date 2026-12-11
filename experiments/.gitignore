@@ -1,0 +1,4 @@
+# Manuscript text, generated outputs and answer keys stay local.
+outputs/
+blind/
+key.csv

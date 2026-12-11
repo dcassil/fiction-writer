@@ -1,4 +1,4 @@
-# Scoring sheet — experiment 001, case 1
+# Scoring sheet — test 1
 
 Fill in before opening `key.csv`.
 
