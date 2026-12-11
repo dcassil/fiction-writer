@@ -1,6 +1,6 @@
 # Adaptive orchestrator
 
-Deferred in v2.1. With five core skills the author or a short script can route by hand; build this only when manual routing becomes the bottleneck.
+Deferred in v2.1. With seven lightweight capabilities the author or a short script can route by hand; build this only when manual routing becomes the bottleneck.
 
 ## Vision
 Coordinate a collaborative writing environment, not a rigid pipeline. Select the few capabilities that improve the task and leave the writer free to create.
