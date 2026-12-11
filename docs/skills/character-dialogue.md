@@ -1,0 +1,14 @@
+# Character engine and dialogue
+
+## Vision
+Characters are people with independent lives, not employees of the plot. Dialogue should emerge from relationships, immediate desires, misunderstandings and individual voices.
+
+## Ideas
+Maintain persistent identity (values, worldview, habits, memories, voice), current state (fatigue, immediate desires, preoccupations), knowledge boundaries (known, suspected, misunderstood, unknown), private motivation (fears, loyalties, insecurities), and evolving relationship dynamics. Give each actor incomplete knowledge; avoid leaking the author's desired outcome. Characters can be wrong, evasive, distracted, silent, or funny without trying.
+
+## Proposed design
+Input: shared situation plus private role-specific character context; a turn history contains only visible dialogue/actions. Independent actors respond naturally with brief lines/actions; conductor can allow interruptions, pauses, multiple participants, or scene termination. Novelist owns pacing and selection. Do not mechanically alternate lines forever or transcribe the simulation as finished prose. Record accepted changes to state only after integration.
+Example: a late friend arrives after the others have eaten the shared fries. Start with "Glad you could finally make it." Let the late friend respond with their own context, not a script. Test whether natural relationship signals emerge.
+
+## Test
+Compare solo dialogue, independent role play and lead/partner refinement. Blind readers identify characters without tags where practical and report inferred relationships, humor, emotional authenticity and artificial exposition.

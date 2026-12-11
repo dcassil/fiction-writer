@@ -1,28 +1,14 @@
-# Fiction Studio Lite — v0.2.1 preview
+# Fiction Studio v2 — design workspace
 
-A portable skills-only fiction development, drafting and editorial toolkit. No custom server or API. Includes progressive creative collaboration, comparative style calibration, continuity and revision workflows. Open-ended creative development now defaults to brief collaboration, original story exploration and proactive refinement before presenting proposals. Explicit immediate requests and settled creative choices retain direct delivery.
+Status: exploratory architecture, not an installable release. Established 2026-12-11.
 
-## Install in Claude Code
+The previous implementation is preserved byte-for-byte under [archive/](archive/). The main branch is unchanged. The v2 branch is a clean space to investigate a different creative architecture, not a mandate to implement every proposed capability.
 
-```
-/plugin marketplace add dcassil/fiction-writer
-/plugin install fiction-studio-lite@fiction-writer
-```
+## Start here
+- [Vision](docs/VISION.md): goals, principles, observations and success criteria.
+- [Proposed system design](docs/DESIGN.md): components, contracts, context and memory.
+- [Multi-agent interaction design](docs/MULTI-AGENT.md): collaboration, routing, debate, examples and termination.
+- [Research and evaluation](docs/RESEARCH.md): experiments and implementation sequence.
+- [Skill catalog](docs/skills/README.md): individual candidate capabilities, their vision, ideas and proposed design.
 
-On Claude Code 2.1.275 or later, one step also works:
-
-```
-/plugin install fiction-studio-lite --marketplace dcassil/fiction-writer
-```
-
-## Install in Codex
-
-Clone this repository. From a trusted local environment, run `codex plugin marketplace add <absolute-path-to-fiction-writer>` then `codex plugin add fiction-studio-lite@fiction-writer`. In supported desktop clients, select the Fiction Writer marketplace in the plugin directory. For an eligible workspace ZIP import, archive the contents of `plugins/fiction-studio-lite/` with `plugin.json` at ZIP root. Account and host availability vary.
-
-## Verification
-
-Development preview; authenticated native activation of this version remains unverified. Earlier local CLI installation/discovery was tested. Try a new conversation requesting a supporting character with independent ambitions. GitHub access and scheduling permissions are separate. No private manuscripts or development fixtures are included.
-
-## Distribution
-
-Runtime source version: 0.2.1. No open-source license has been selected; public visibility alone does not grant redistribution rights.
+All model preferences are preliminary observations, not established benchmarks. Design suggestions are proposals, not accepted requirements. Avoid turning this documentation into a giant mandatory writing prompt. Only the relevant portions belong in a given agent's context.
