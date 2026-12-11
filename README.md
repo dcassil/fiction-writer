@@ -13,6 +13,7 @@ The previous implementation is preserved byte-for-byte under [archive/](archive/
 
 ## Product direction and interactive workflows
 - [Local-first product and sync](docs/PRODUCT-AND-SYNC.md): CLI, hosted option, global library, sync and promotion.
+- [Series and collections](docs/SERIES-AND-COLLECTIONS.md): shared canon, style, samples and multi-book arcs without folder requirements.
 - [Learn](docs/skills/learn.md), [Ingest](docs/skills/ingest.md), [Colab](docs/skills/colab.md), [Reference Curator](docs/skills/reference-curator.md), [Assistive and autonomous work](docs/skills/assist-and-autonomous.md).
 
 All model preferences are preliminary observations, not established benchmarks. Design suggestions are proposals, not accepted requirements. Avoid turning this documentation into a giant mandatory writing prompt. Only the relevant portions belong in a given agent's context.

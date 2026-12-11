@@ -11,3 +11,6 @@ Import paste/files, classify technique, tone, context, POV, relationship dynamic
 
 ## Example categories
 Irony, twist and reveal, sarcasm, deadpan, dialogue, interaction styles, action, narrative rhythm, subtext, tone, mood, perspective, transitions. Include contrasting strong examples rather than implying one correct style. Use user selections as evidence, not immutable rules.
+
+## Group references
+In addition to universal, author-global and project references, allow series/collection-owned examples for shared voices, tone, themes and worlds. Retrieve only for applicable member projects and honor spoiler boundaries. Recommend group scope rather than global for material specific to that series. See [scope design](../SERIES-AND-COLLECTIONS.md).

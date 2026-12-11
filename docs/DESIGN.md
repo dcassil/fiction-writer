@@ -45,3 +45,6 @@ Establish intention -> optionally imagine material or simulate interaction -> co
 Phase 0: lightweight prompt packs and manually orchestrated trials. Phase 1: reproducible CLI runner with adapters and context snapshots. Phase 2: selective agent collaboration and durable book state. Phase 3: optional automatic routing, preference learning and host integrations. A hosted runtime, API vs subscription CLI usage, persistence and schema choices remain open. Do not expose subscription/account secrets; supported authentication and billing differ across hosts. No assumption that ChatGPT account memory is available through an API or CLI.
 
 See [multi-agent design](MULTI-AGENT.md), [research](RESEARCH.md), and [skills](skills/README.md).
+
+## Cross-project scope
+The local shared database distinguishes author-global data from series/collection-owned data. A book may be a standalone project or belong to logically linked groups without a directory hierarchy. Context assembly must filter by membership, sharing domains, revision and story-time/reader knowledge. Project text remains authoritative for project-only data; accepted group canon requires explicit reconciliation. See [series and collections](SERIES-AND-COLLECTIONS.md).

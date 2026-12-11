@@ -16,3 +16,6 @@ Temporary working map, evidence pointers, <=600-word summary, accepted project m
 
 ## Test
 Partial manuscript, conflicting notes, multiple POVs, unreliable narrator, ambiguous tone, author corrections, accepted summary with skipped detail review.
+
+## Existing series or collection
+During onboarding optionally join/create a logical group without changing file layout. When ingesting a member book, compare temporary findings with accepted shared canon and style; ask author about consequential contradictions or proposed group additions. A book's approved summary does not automatically approve changes to the series. Explicitly choose books for multi-book ingest. See [scope design](../SERIES-AND-COLLECTIONS.md).

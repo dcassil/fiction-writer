@@ -15,3 +15,6 @@ Other skills contain a lightweight optional learning hook: when an agent or user
 
 ## Test
 Repeated imports, conflicting samples, multiple projects, offline mode, changed/deleted files, rights/scope isolation, promotion and correction. Compare retrieval and author satisfaction over time.
+
+## Series and collection learning
+Default project; suggest an explicitly named series/collection when material is reusable across its books but inappropriate for author-global taste (e.g. a recurring character voice). Global remains separate. Author approves promotion; enforce group membership and permissions. No automatic sharing or cloud upload. See [scope design](../SERIES-AND-COLLECTIONS.md).

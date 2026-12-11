@@ -11,3 +11,6 @@ Store accepted vs proposed state, provenance, effective chapter/scene, dependenc
 
 ## Test
 Plant continuity issues and intentional misdirection; measure precision, recall and false alarms. Compare selective context to full-project context for natural prose and consistency over multiple chapters.
+
+## Across books
+Retrieve accepted series/collection canon only for member projects with the relevant sharing domain. Separate world timeline, book order, reader reveals and character knowledge. Compare new book findings against group canon and propose revisions or flag retcons rather than silently changing it. Group style is a default, not an immutable book requirement. See [series and collections](../SERIES-AND-COLLECTIONS.md).
