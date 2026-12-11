@@ -1,9 +1,20 @@
 # Option 1 — local-first product, CLI and optional hosted service
 
-Status: proposed, based on the author's December 11 product direction; no implementation approved yet.
+Status: preferred initial direction agreed December 11, 2026: machine-local shared lightweight database plus project text files, with a path to hosted sync/dashboard. Specific database technology, schema and interfaces below are proposals; no implementation started.
 
 ## Vision
 Serve collaborative, assistive and autonomous writing. A small dashboard, backend/database, user accounts, signup and possible subscription model provide portable preferences and learning. CLI handles init, plugin installation, API interface, local workspace, login and sync. Preserve normal file-based writing and offline operation; cloud is optional for core creative use. The database primarily supports settings, preferences and learning data, not manuscript storage.
+
+## Preferred initial architecture — local database first
+All projects on a user's machine share one lightweight database (SQLite recommended, pending implementation decision) in a per-OS user application data directory. Project files remain portable human-readable text. The CLI and host skills use a common application/repository interface rather than implementing storage separately or issuing arbitrary SQL. No daemon or hosted account is required for local operation; model inference may still require network access.
+
+Source of truth: project manuscript, accepted canon, project-specific preferences and project samples are text files within the project (or existing user-selected paths). The global database owns approved cross-project preferences, global sample metadata and text or references to locally managed source files, learning decisions, pack manifests, project registration and revision metadata. Project-specific indexes in the DB are disposable projections, not a second authoritative copy of the book. Keep private source text out of logs and Git by default. Use stable project and sample IDs, hashes and revisions rather than absolute paths as identities.
+
+Shared data flows through the same local application interface: project reads effective global preferences/samples, overlays project-specific files, and proposes approved global additions. Global writes transact in the database; file edits are detected on init/session/explicit sync and re-indexed incrementally. Changes in project A become available to project B on its next access/refresh, without copying entire libraries. Do not perform two-way mirroring of every file or overwrite project decisions with global defaults. Cross-store promotion should be idempotent and recoverable: record a stable source ID/hash and approval, commit global record, then update project reference; reconcile interrupted operations on next run. Never require cloud access for these operations.
+
+Implementation proposal: versioned SQLite migrations, transactions, foreign keys, busy timeout and appropriate concurrency handling (WAL if appropriate); backups using SQLite-supported mechanisms, not naive copying of an active DB. Initial logical entities: global preferences, samples, tags, preference/learning events, pack versions, project registry, optional local search projections. Full-text search and metadata filtering first; embeddings optional only if retrieval quality merits them. Provide local export/import and rebuildable indexes. Separate settings and credentials; tokens in OS credential store.
+
+Future boundary: define domain operations such as list/resolve samples, approve promotion, read/update preferences, register project and fetch changes. Local repository implementation first; future remote adapter and sync transport use the same domain IDs, revision semantics and authorization boundaries. A future backend may use a different database engine and account scope without changing project text layout or writing skills. Do not build networking, auth, dashboard, subscriptions or elaborate distributed synchronization before a proven need. Introduce portable versioned records now, not an always-running server or speculative synchronization framework. Cloud sync, if added, remains opt-in with explicit content allowlists as described below.
 
 ## Workspace proposal
 ```
