@@ -5,7 +5,7 @@ Status, stated once for the whole workspace: this is exploratory design, not an 
 v2.1 revises the v2 design after review; [what changed and why](docs/CHANGES-v2.1.md). The v2 branch is untouched, main is unchanged, and the previous implementation is preserved under [archive/](archive/).
 
 ## Do this first
-Run experiments 001, 002 and 007 by hand on one real chapter before building anything. See [research](docs/RESEARCH.md#first-step).
+Run experiments 001, 002 and 007 by hand on one real chapter before building anything. The kit is in [experiments/001-baseline](experiments/001-baseline/README.md); background in [research](docs/RESEARCH.md#first-step).
 
 ## Start here
 - [Vision](docs/VISION.md): goals, principles and success criteria.
