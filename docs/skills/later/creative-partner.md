@@ -1,5 +1,7 @@
 # Creative partner — humor, irony, surprise and subtext
 
+Deferred in v2.1 pending experiment 004: a consulted partner has to beat a second sample from the same writer.
+
 ## Vision
 A collaborator that recognizes creative opportunities and helps realize them. Distinguish recognizing an effect, inventing an approach and executing it.
 

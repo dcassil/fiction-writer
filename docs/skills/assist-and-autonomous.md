@@ -1,16 +1,35 @@
-# Assistive and autonomous work — proposed skill family
+# Assistive and autonomous work
 
 ## Vision
-Support human authors at any level of delegation. Review, critique and coaching are separate from rewriting; autonomous agents still preserve authorial intent and accountability.
+Support authors at any level of delegation. Review, critique and coaching are separate from rewriting. When the author is the one writing, the aim is a better writer and a book that sounds more like them, not more like the model.
+
+## Modes
+Collaborative (the human takes part), assistive (the human writes; the AI reviews, coaches and keeps state) and autonomous (delegated creation). All three share the same story state, samples and accepted taste. Changing mode does not change permissions or relax constraints.
 
 ## Review
-Read requested manuscript scope and assess reader experience, continuity, voice, pacing and concrete issues. Use independent reader or editorial roles as appropriate. Give findings grounded in excerpts, distinguish actual issues from preferences, and do not edit unless asked. Can review a fragment, chapter, arc or complete book.
+Read the requested scope and report reader experience, continuity, thread and promise status, voice and pacing. Ground findings in excerpts, separate real issues from preferences, and do not edit unless asked. Scope can be a fragment, a chapter, an arc or a whole book.
 
-## Critique / coach
-Critique explains why something works or fails and offers examples or alternatives. Coach helps the author develop their own writing and judgment, using tailored observations, short demonstrations and optional exercises; don't take over the author's work unless asked. Preserve strengths and give appropriately candid feedback. Distinguish targeted coaching from general review.
+## Coaching
+How feedback is given decides whether it helps.
+
+- **Reaction before diagnosis.** Start with what a reader experienced: where attention held, where it drifted, what was inferred, what was confusing. The author often sees the cause unaided.
+- **One or two priorities.** Name the change that would most improve the piece and stop. A list of fifteen notes teaches nothing and gets none of them done.
+- **Say what works, specifically.** Point at the lines doing the most and say why, so they survive revision and the author learns their own strengths.
+- **Show fixes in the author's voice.** When demonstrating, build from the author's own sentences and their [voice sheets](../VOICE-SHEETS.md), and keep demonstrations short. Often the best demonstration is the author's own stronger passage from elsewhere in the manuscript.
+- **Give the principle, then hand it back.** Explain the mechanism in a sentence or two and let the author do the rewrite. Offer an exercise only when asked or when a pattern keeps recurring.
+- **Track patterns over time.** The thread ledger and tics ledger apply to the author's chapters as well. "This is the fourth scene to end on a one-liner" is more useful than any single-scene note.
+- **Be candid.** Softened feedback wastes the author's time. Distinguish "this is not working" from "I would have done it differently".
+
+## The main risk: voice drift
+Every accepted suggestion moves the text a little toward the model's defaults: smoother, more balanced, more explained, tidier at the end of paragraphs. Over a book this erases the author. Guards:
+
+- Suggestions are suggestions. Never rewrite beyond the requested span.
+- Do not smooth deliberate roughness. Ask whether an oddity is intended before calling it a fault.
+- Periodically compare recent chapters with the author's early, unassisted pages and report any shift in sentence shape, vocabulary or rhythm. The author decides whether it is growth or drift.
+- Keep the author's unassisted prose as the anchor sample; assisted passages do not replace it.
 
 ## Autonomous work
-Author specifies deliverable, constraints, scope and delegation. Orchestrator chooses lead and selectively invokes architect, novelist, character agents, creative partners, blind readers, continuity and editor. Work in versioned candidates; integrate only within authorized scope, report decisions and unresolved questions, protect accepted content. Bound budget and rounds; escalate consequential unresolved choices and retain partial work on failure. No automatic publishing or upload. Support a single chapter, multiple chapters, research, outline or targeted revision; long work may be checkpointed where runtime supports it. See multi-agent design. Ambient learning remains an optional post-task proposal.
+The author specifies deliverable, constraints, scope and delegation. Work proceeds in versioned candidates within authorized scope, reports decisions and open questions, and protects accepted content. Budget and rounds are bounded; consequential unresolved choices go to the author; partial work is kept on failure. No automatic publishing or upload. The chapter update still runs, with the author approving the canon diff unless that is delegated too. See [multi-agent design](../MULTI-AGENT.md). Ambient learning remains an optional proposal after the task.
 
-## Shared modes
-Collaborative (human participates), assistive (human writes, AI learns/reviews/coaches), autonomous (delegated creation). The same project memory, sample index and accepted taste support all three. Mode changes do not change permissions or silently relax constraints.
+## Test
+For coaching: does the author's next unassisted chapter improve on the coached issue, and do blind readers still recognise the author's voice after ten assisted chapters?

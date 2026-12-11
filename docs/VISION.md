@@ -18,12 +18,14 @@ Human-like qualities include purposeful imperfection, lived observation, individ
 
 ## Product principles
 1. A rotating creative lead owns a deliverable; collaborators provide distinct perspectives rather than coauthoring every sentence by committee.
-2. Use selected original examples and accepted book prose to communicate taste. Prefer positive demonstrations over large negative rule lists.
+2. The author's own accepted prose is the primary anchor for taste and voice; invented demonstrations are a fallback. Sample sets span registers and lengths rather than one cadence. Prefer positive demonstrations over large negative rule lists.
 3. Give agents narrow, role-specific context. Keep analytical instructions out of the novelist's immediate environment.
 4. Allow exploratory alternatives, independent disagreement, optional collaboration and deliberate creative risk. Do not require consensus.
 5. Preserve remarkable material and revise proportionately. Stop when further work is unlikely to improve the book.
 6. Keep author intent, accepted canon and actual non-negotiables authoritative. Distinguish them from suggestions and subjective craft preferences.
 7. Treat model assignment, reasoning level and collaboration intensity as empirical choices, not permanent identities.
+8. Track what is in motion, not only what is true: threads, promises to the reader and arc positions are first-class, across books.
+9. When assisting, strengthen the author's voice; never drift it toward the model's.
 
 ## Success
 A reader wants to continue, recognizes distinct characters, experiences intended emotional beats without being instructed how to feel, discovers surprises that are earned, and remembers particular lines or scenes. Human blind comparisons across genres, sustained book quality, author acceptance and originality are stronger evidence than self-assigned scores. Respect creative freedom and reader disagreement.

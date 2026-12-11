@@ -1,19 +1,30 @@
-# Fiction Studio v2 — design workspace
+# Fiction Studio v2.1 — design workspace
 
-Status: exploratory architecture, not an installable release. Established 2026-12-11.
+Status, stated once for the whole workspace: this is exploratory design, not an installable release. Everything here is a proposal until an experiment supports it, and model preferences are observations rather than benchmarks. Individual documents do not repeat this.
 
-The previous implementation is preserved byte-for-byte under [archive/](archive/). The main branch is unchanged. The v2 branch is a clean space to investigate a different creative architecture, not a mandate to implement every proposed capability.
+v2.1 revises the v2 design after review; [what changed and why](docs/CHANGES-v2.1.md). The v2 branch is untouched, main is unchanged, and the previous implementation is preserved under [archive/](archive/).
+
+## Do this first
+Run experiments 001, 002 and 007 by hand on one real chapter before building anything. See [research](docs/RESEARCH.md#first-step).
 
 ## Start here
-- [Vision](docs/VISION.md): goals, principles, observations and success criteria.
-- [Proposed system design](docs/DESIGN.md): components, contracts, context and memory.
-- [Multi-agent interaction design](docs/MULTI-AGENT.md): collaboration, routing, debate, examples and termination.
-- [Research and evaluation](docs/RESEARCH.md): experiments and implementation sequence.
-- [Skill catalog](docs/skills/README.md): individual candidate capabilities, their vision, ideas and proposed design.
+- [Vision](docs/VISION.md): goals, principles and success criteria.
+- [Design](docs/DESIGN.md): components, data model, context and authority.
+- [Research](docs/RESEARCH.md): experiments, metrics and build sequence.
 
-## Product direction and interactive workflows
-- [Local-first product and sync](docs/PRODUCT-AND-SYNC.md): CLI, hosted option, global library, sync and promotion.
-- [Series and collections](docs/SERIES-AND-COLLECTIONS.md): shared canon, style, samples and multi-book arcs without folder requirements.
-- [Learn](docs/skills/learn.md), [Ingest](docs/skills/ingest.md), [Colab](docs/skills/colab.md), [Reference Curator](docs/skills/reference-curator.md), [Assistive and autonomous work](docs/skills/assist-and-autonomous.md).
+## Story state
+The artifacts that keep a long work coherent. All are plain text files the author can read and edit.
+- [Plot threads, promises and arcs](docs/PLOT-THREADS.md): what is in motion and what the reader has been promised, across books.
+- [Voice sheets](docs/VOICE-SHEETS.md): each character's voice, anchored in accepted lines, with a routine check.
+- [Scene brief](docs/SCENE-BRIEF.md): what the novelist is handed.
+- [Series and collections](docs/SERIES-AND-COLLECTIONS.md): shared canon and arcs without a required folder layout.
 
-All model preferences are preliminary observations, not established benchmarks. Design suggestions are proposals, not accepted requirements. Avoid turning this documentation into a giant mandatory writing prompt. Only the relevant portions belong in a given agent's context.
+## Skills
+[Catalog](docs/skills/README.md). Five core skills to start: story architect, novelist, blind reader, continuity ledger, and learn/ingest. Author-facing: collaboration and coaching. The rest wait in `docs/skills/later/` until an experiment earns them a place.
+
+## Storage and collaboration
+- [Local-first storage](docs/LOCAL-FIRST.md): project files, local index, rights and privacy.
+- [Multi-agent interaction](docs/MULTI-AGENT.md): the patterns in use and the ones deferred.
+- [Parked: hosted service and sync](docs/deferred/HOSTED-AND-SYNC.md).
+
+Avoid turning this documentation into a giant mandatory writing prompt. Only the relevant portion belongs in a given agent's context.

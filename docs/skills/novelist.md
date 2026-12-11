@@ -1,19 +1,37 @@
 # Novelist and narration
 
 ## Vision
-Write prose that feels lived rather than directed. Maintain a coherent authorial identity while allowing creative freedom.
+Write prose that feels lived rather than directed. Hold a coherent authorial identity while keeping creative freedom.
+
+## Input
+- A [scene brief](../SCENE-BRIEF.md): wants, what goes unsaid, what changes, particulars. No emotion labels.
+- [Voice sheets](../VOICE-SHEETS.md) for the characters who speak.
+- Two or three samples, led by the author's own accepted prose from this book.
+- The preceding pages.
+
+Nothing else. No thread ledger, no tics ledger, no rule list, no review checklist. The novelist writes uninterrupted and returns prose without commentary.
 
 ## Ideas
-Draft from chapter intent, selected context and the strongest accepted prose. Use distinct rhythm, POV, perception and meaningful omission. Demonstrate rather than describe desired effects. Avoid the tendency to translate an outline into director-like prose. A writer may choose a surprising detail or alter the presentation while preserving intent and canon.
+Use distinct rhythm, point of view, perception and meaningful omission. The writer may choose a surprising detail, ignore an offered particular or change the presentation, as long as intent and canon hold. Avoid translating the brief into director-like prose.
 
-Director-like example: Elliot hesitated at the doorway, apprehensive about what Mercer might tell him.
+Director-like: Elliot hesitated at the doorway, apprehensive about what Mercer might tell him.
+
 Alternative:
 > Mercer's door was open. I stood there long enough for him to notice.
 >
 > "You coming in, or are we doing this from the hallway?"
 
-## Proposed design
-Provide a small positive prompt, 1–3 relevant examples as an initial experiment, accepted canon and chapter/scene intention. The novelist writes uninterrupted by routine validation. It may consult partners at points of genuine uncertainty. Lead integrates and selectively revises, keeps the best lines and can decline subjective suggestions. Claude is an initial candidate for chapter drafting/integration; compare ChatGPT and other models, harnesses and reasoning levels. Output prose rather than explanatory commentary unless requested.
+## A caution about samples
+The short demonstrations across these docs share one register: brief declaratives, deadpan, closing on a turn. It is one voice among many, and one that models overproduce; a book where every paragraph lands a line reads as machine-made within a chapter. Those examples illustrate a point. They are not the house style.
+
+Sample sets handed to the novelist should include passages of 150 words or more, taken mid-scene, with ordinary sentences doing ordinary work and no turn at the end. Drafted from the example in the scene brief:
+
+> The freezer log was still in my hand when I got to Mercer's office, which I noticed only because I'd tried to knock with it. He was eating rice out of a container with the lid tucked underneath, the way he did when he meant to get back to something, and he pointed at the chair with his fork without looking up from the screen. I didn't sit. One side of the blinds had been broken since spring and the sun came through in a slab across his keyboard, so that he typed with his left hand in the light and his right in the dark. I said I had a question about the March runs and he said sure, and kept typing, and I stood there working out whether to ask the question I'd come with or the smaller one next to it. His phone lit up face down on the desk. He turned it over, read it, and put it back the way it was.
+
+Illustrative original sample, not book canon. Once the author's own chapters exist, they replace it.
+
+## After drafting
+The novelist may consult at a point of real uncertainty. It revises selectively in response to reader observations, keeps the best lines and can decline subjective suggestions. Feedback from the tics ledger or the attribution check arrives as specific spans to reconsider, not as standing prohibitions.
 
 ## Test
-Blind comparisons across authorial voices and genres, including chapter-length drafting and long-form coherence. Measure overexplaining, narrative rhythm, character voice, surprising details and preservation of accepted material.
+Blind comparisons across voices and genres, at chapter length and over many chapters. Measure overexplaining, rhythm, character voice, surprising detail, author keep rate, and whether cadence stays varied from chapter 1 to chapter 20.

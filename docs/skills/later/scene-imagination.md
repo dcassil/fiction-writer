@@ -1,5 +1,7 @@
 # Story explorer and scene imagination
 
+Deferred in v2.1 pending experiment 003. Its useful output, concrete particulars, is now a field of the [scene brief](../../SCENE-BRIEF.md), which the architect or author can fill without a separate skill.
+
 ## Vision
 Imagine events and human behavior before converting them into sentences when useful. Discover material that the outline did not explicitly demand.
 

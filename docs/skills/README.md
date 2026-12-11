@@ -1,25 +1,29 @@
-# Candidate skill catalog
+# Skill catalog
 
-Each document is a design note, not an active skill prompt. Skills should be independent, selectively invoked and tested before inclusion. Each describes vision, ideas and proposed design.
+Each document is a design note, not an active skill prompt. Most tasks should invoke one or two skills.
 
-- [Story architect](story-architect.md)
-- [Story explorer and scene imagination](scene-imagination.md)
-- [Character engine and dialogue](character-dialogue.md)
-- [Novelist and narration](novelist.md)
-- [Creative partner: humor, irony and twists](creative-partner.md)
-- [Taste and example library](taste-library.md)
-- [Blind reader](blind-reader.md)
-- [Editorial and revision](editor.md)
-- [Continuity and project memory](continuity.md)
-- [Orchestrator](orchestrator.md)
+## Core five
+Start here. These are enough to draft a chapter, find out how it reads, and keep a series coherent.
 
-The catalog may be split or combined based on experiments. Most tasks should invoke only a few skills.
+- [Story architect](story-architect.md): structure, threads, arcs and scene briefs.
+- [Novelist](novelist.md): prose from a brief.
+- [Blind reader](blind-reader.md): what a reader experiences, and the voice attribution check.
+- [Continuity ledger](continuity.md): thread queries before drafting, the chapter update after acceptance, the tics ledger.
+- [Learn](learn.md) and [ingest](ingest.md): taste from the author's own prose; adopting an existing manuscript.
 
-## Author-facing capabilities
-- [Literary reference curator](reference-curator.md)
-- [/learn](learn.md)
-- [/ingest](ingest.md)
-- [/colab](colab.md): brainstorm, outline, dialogue, write
-- [Assistive and autonomous work](assist-and-autonomous.md)
+They work over shared artifacts: [plot threads](../PLOT-THREADS.md), [voice sheets](../VOICE-SHEETS.md) and the [scene brief](../SCENE-BRIEF.md).
 
-See [local-first product and sync](../PRODUCT-AND-SYNC.md) for onboarding and portability.
+## Author-facing
+- [/colab](colab.md): brainstorm, outline, dialogue, write.
+- [Assistive and autonomous work](assist-and-autonomous.md): review, coaching and delegation.
+
+## Later
+In [later/](later/). Each note opens with what would bring it back.
+
+- [Scene imagination](later/scene-imagination.md)
+- [Character dialogue simulation](later/character-dialogue.md)
+- [Creative partner](later/creative-partner.md)
+- [Editor](later/editor.md)
+- [Orchestrator](later/orchestrator.md)
+- [Taste library](later/taste-library.md)
+- [Reference curator](later/reference-curator.md)
