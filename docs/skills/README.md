@@ -14,3 +14,12 @@ Each document is a design note, not an active skill prompt. Skills should be ind
 - [Orchestrator](orchestrator.md)
 
 The catalog may be split or combined based on experiments. Most tasks should invoke only a few skills.
+
+## Author-facing capabilities
+- [Literary reference curator](reference-curator.md)
+- [/learn](learn.md)
+- [/ingest](ingest.md)
+- [/colab](colab.md): brainstorm, outline, dialogue, write
+- [Assistive and autonomous work](assist-and-autonomous.md)
+
+See [local-first product and sync](../PRODUCT-AND-SYNC.md) for onboarding and portability.

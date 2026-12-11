@@ -1,0 +1,51 @@
+# Option 1 — local-first product, CLI and optional hosted service
+
+Status: proposed, based on the author's December 11 product direction; no implementation approved yet.
+
+## Vision
+Serve collaborative, assistive and autonomous writing. A small dashboard, backend/database, user accounts, signup and possible subscription model provide portable preferences and learning. CLI handles init, plugin installation, API interface, local workspace, login and sync. Preserve normal file-based writing and offline operation; cloud is optional for core creative use. The database primarily supports settings, preferences and learning data, not manuscript storage.
+
+## Workspace proposal
+```
+project/
+  [existing manuscript and folders, unchanged]
+  fw/
+    project.json
+    canon/
+    samples/
+      inbox/
+      project/
+    index/
+    preferences/
+    drafts/
+    sync/
+```
+A user-global library outside any particular project (e.g. OS application data folder) contains downloaded universal packs, private global examples and global settings. Project index references global items by stable IDs and hashes; no need to replicate all raw samples per project. Optionally accept a pre-existing root samples/ folder as an intake source. Keep generated caches, private copyrighted text, tokens and machine-local sync state out of Git by default; provide explicit sharing/export controls. Do not change existing user files without permission.
+
+## CLI and onboarding
+Illustrative commands: fiction-studio init, login, logout, install [host], sync, status, doctor, samples import/promote, config. Use supported provider authentication; store tokens in OS credential storage. Expose local API or MCP interface only as needed by host integrations. Init is idempotent: detect existing fw, existing manuscript, host plugin installation and login state; scaffold missing files; optionally pull global settings and universal packs after user selection; offer install/login but permit offline mode. Offer /ingest if existing work, /learn if samples or existing work, or start a new project via collaboration. Never run heavyweight reading or upload automatically. Show next useful commands. Re-init preserves accepted state.
+
+## Reference layers
+1. Universal: versioned curated public-domain (verify exact work/edition and jurisdiction) and original or licensed samples distributed with plugin or downloadable packs.
+2. User global: private examples and generalizable preferences reusable across books, explicitly approved; raw text local by default.
+3. Project: manuscript-specific accepted prose, character voices and world-specific preferences; stays scoped to that project.
+4. Session/inbox: unprocessed imports or proposed fragments; no automatic promotion.
+
+Personal copyrighted excerpts may be supplied privately to the model when the user chooses and has an appropriate basis to do so; private use is not automatically fair use. Do not distribute or include in shared exports, training, telemetry or hosted research by default. Warn that external model inference may transmit the selected text and provider retention varies. Offer original demonstrations of the same general technique or licensed/public-domain alternatives. Record provenance, author/title/edition where known, source rights status, permissions, sensitivity and allowed uses. No automatic uploading raw excerpts or derived representations that leak source text.
+
+## Sync semantics (proposed)
+- Local global library is the single shared source for all projects on a device; projects resolve global IDs at runtime. Add/promote in A and B can see it on next index refresh without copying or downloading duplicate text.
+- Cloud sync defaults to global settings, explicit preference decisions, approved non-sensitive tags/learning metadata and versioned pack manifests. Raw manuscript and samples stay local. Derived data can also be sensitive; use allowlisted fields, inspectability and opt-out. No project content or private embeddings in sync by default.
+- Across devices, metadata-only records may reference unavailable raw text. Mark unavailable, don't invent it or use stale content. User can manually export/import private global samples, or opt into a separately designed private encrypted sync mechanism after reviewing privacy, key recovery, storage and rights considerations. Do not promise that metadata-only sync transports example text.
+- On init, explicit sync, and optionally at session start when online, pull approved global updates. Existing projects refresh indexes when shared library revision changes. No uncontrolled rewriting of project voice; pin/override global samples per project, with a notification or diff when useful.
+- Track immutable sample ID, content hash, revision, scope, provenance, user approval, timestamp, tombstone, device sync cursor and availability. Deduplicate on hash within appropriate rights/scope; preserve attribution and revisions. Use idempotent upserts and optimistic versions; additive events union, conflicting settings resolve via explicit choice for meaningful conflicts, low-risk preferences may use documented last-write-wins. Deletion propagates via tombstones; distinguish remove from project vs delete globally. Retry offline queue on reconnect, never block writing. Use per-account authorization, backups/deletion/export policies; no claim of encryption until implemented.
+- Effective preferences: explicit project overrides > approved user-global preferences > universal defaults; specific current author request supersedes defaults. Global taste is inspiration not a strict style mandate.
+
+## Promotion decisions
+Project-only by default. AI may recommend global when a fragment demonstrates portable craft (comic timing, natural interaction, subtext, rhythm, reveal), is not dependent on named characters/canon/plot context, matches expressed taste, is strong enough to reuse, and rights/privacy permit the intended scope. Project-specific voice, plot spoilers, intimate material, unconfirmed drafts and examples tied to a single book stay local unless author explicitly decides otherwise. Global scope does not mean public distribution or cloud upload. Offer global original derivative example with different expression when appropriate. Author approves promotion and may demote/delete; keep project references by ID, avoid duplicates. Suggest at end of requested work, not mid-flow; suppress repeated suggestions.
+
+## Hosted dashboard
+Potential minimal features: signup/login/account, settings and sync controls, approved global preference/learning metadata, universal pack catalog/version, devices/sync status, data export/delete, optional subscription/billing. Consider local-only MVP before backend; evaluate willingness to pay and cross-device need. No mandatory hosting, model proxy, manuscript uploads, or full web editor assumed. CLI and plugin should still be useful when service unavailable. Hosted subscription is a business hypothesis; decide what value justifies it and distinguish model provider costs.
+
+## Open decisions
+Folder conventions, supported hosts and local interface, platform-specific auth/storage, licensing verification, dashboard scope, free vs paid capabilities, sync encryption and conflict UI, whether universal packs are bundled or on-demand, and how much derived learning is safe/useful to sync.

@@ -11,4 +11,8 @@ The previous implementation is preserved byte-for-byte under [archive/](archive/
 - [Research and evaluation](docs/RESEARCH.md): experiments and implementation sequence.
 - [Skill catalog](docs/skills/README.md): individual candidate capabilities, their vision, ideas and proposed design.
 
+## Product direction and interactive workflows
+- [Local-first product and sync](docs/PRODUCT-AND-SYNC.md): CLI, hosted option, global library, sync and promotion.
+- [Learn](docs/skills/learn.md), [Ingest](docs/skills/ingest.md), [Colab](docs/skills/colab.md), [Reference Curator](docs/skills/reference-curator.md), [Assistive and autonomous work](docs/skills/assist-and-autonomous.md).
+
 All model preferences are preliminary observations, not established benchmarks. Design suggestions are proposals, not accepted requirements. Avoid turning this documentation into a giant mandatory writing prompt. Only the relevant portions belong in a given agent's context.
